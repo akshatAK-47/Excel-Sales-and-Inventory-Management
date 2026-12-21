@@ -40,4 +40,4 @@ An end-to-end Microsoft Excel project covering data import, cleansing, table for
 ### 6. Filtering, Page Setup & Finalization
 
 -   Use `FILTER` to extract `Electronics` and `Apparel` records, convert to values for sorting and top-5 pivot analysis, and insert a custom header logo via **Page Setup** .
--   Configure landscape orientation, print area (`A1:J105`), horizontal/vertical centering, header/footer page numbers, document title metadata (`Sales Management Report`), and save the workbook (45:59-49:06).
+-   Configure landscape orientation, print area (`A1:J105`), horizontal/vertical centering, header/footer page numbers, document title metadata (`Sales Management Report`), and save the workbook.
